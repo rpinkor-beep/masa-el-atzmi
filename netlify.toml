@@ -1,7 +1,0 @@
-[build]
-  command = "mkdir -p public netlify/functions && cp index.html public/ && cp responses.js netlify/functions/responses.mjs"
-  publish = "public"
-
-[functions]
-  directory = "netlify/functions"
-  node_bundler = "esbuild"
